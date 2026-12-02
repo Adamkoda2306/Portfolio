@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C2541" />
+      <stop offset="100%" stop-color="#0B132B" />
+    </linearGradient>
+    <clipPath id="badgeClip">
+      <rect x="4" y="4" width="120" height="120" rx="28" />
+    </clipPath>
+  </defs>
+
+  <!-- Badge Background -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)" />
+
+  <g clip-path="url(#badgeClip)">
+    <!-- Subtle teal ambient glow behind character -->
+    <circle cx="64" cy="54" r="44" fill="#5BC0BE" opacity="0.14" />
+
+    <!-- Shoulders / Navy + Teal Sweater (matching hero 3D cartoon) -->
+    <path d="M22 114 C22 86 38 74 64 74 C90 74 106 86 106 114 Z" fill="#2A4060" />
+    <path d="M24 98 L104 98 L106 114 L22 114 Z" fill="#3A6B7E" />
+
+    <!-- Neck -->
+    <rect x="55" y="64" width="18" height="16" rx="8" fill="#D99B72" />
+
+    <!-- Ears -->
+    <circle cx="40" cy="48" r="6.5" fill="#D99B72" />
+    <circle cx="88" cy="48" r="6.5" fill="#D99B72" />
+
+    <!-- Face -->
+    <rect x="41" y="26" width="46" height="45" rx="22" fill="#E6AB84" />
+
+    <!-- Hair (swept dark hair matching hero character) -->
+    <path d="M39 42 C38 22 50 15 66 15 C81 15 90 24 89 42 C87 31 79 26 67 27 C57 28 50 32 45 36 C42 38 40 40 39 42 Z" fill="#141824" />
+    <path d="M48 22 C56 16 70 16 78 23 C70 21 58 22 48 22 Z" fill="#252C3D" />
+
+    <!-- Glasses (dark frames matching hero character) -->
+    <rect x="44" y="41" width="17" height="13" rx="5.5" fill="#1C2541" fill-opacity="0.18" stroke="#1E2433" stroke-width="3" />
+    <rect x="67" y="41" width="17" height="13" rx="5.5" fill="#1C2541" fill-opacity="0.18" stroke="#1E2433" stroke-width="3" />
+    <line x1="61" y1="46.5" x2="67" y2="46.5" stroke="#1E2433" stroke-width="3" />
+
+    <!-- Eyes -->
+    <circle cx="52.5" cy="47.5" r="2.6" fill="#1E2433" />
+    <circle cx="75.5" cy="47.5" r="2.6" fill="#1E2433" />
+
+    <!-- Warm Smile -->
+    <path d="M56 59 Q64 64.5 72 59" stroke="#9D5D3E" stroke-width="2.6" stroke-linecap="round" fill="none" />
+
+    <!-- Open Silver/Slate Laptop in front -->
+    <rect x="28" y="83" width="72" height="39" rx="7" fill="#CBD5E1" stroke="#3A506B" stroke-width="2.5" />
+    <rect x="33" y="87" width="62" height="31" rx="4" fill="#0B132B" />
+    <!-- Glowing teal code/emblem on laptop lid -->
+    <circle cx="64" cy="102" r="6" fill="#5BC0BE" />
+    <circle cx="64" cy="102" r="2.5" fill="#F8FAFC" />
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="4" y="4" width="120" height="120" rx="28" stroke="#5BC0BE" stroke-opacity="0.7" stroke-width="4" />
+</svg>

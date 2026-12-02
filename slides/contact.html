@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B132B" />
+  <title>Contact | Koda Adam</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/contact.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../index.html" class="brand"><span class="brand-dot" aria-hidden="true"></span><span>Koda Adam</span></a>
+      <div class="nav-right">
+        <nav aria-label="Slide Navigation">
+          <ul class="nav-links">
+            <li><a href="home.html" class="nav-link">Home</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link active">Contact</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"></button>
+        <button type="button" id="mobile-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <ul class="mobile-nav-list">
+      <li><a href="home.html" class="nav-link">Home</a></li>
+      <li><a href="skills.html" class="nav-link">Skills</a></li>
+      <li><a href="experience.html" class="nav-link">Experience</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+    </ul>
+  </div>
+
+  <main style="padding-top: var(--nav-height);">
+    <section id="contact" data-slide="contact" class="slide-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="section-subtitle">Looking to build an app, backend service, or smart system? Feel free to reach out and let's talk about how we can work together.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-list reveal">
+            <a href="mailto:adam.koda2995@gmail.com" class="contact-info-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value">adam.koda2995@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/adam-koda-5a8160294/" target="_blank" rel="noopener noreferrer" class="contact-info-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </span>
+              <div>
+                <div class="contact-label">LinkedIn</div>
+                <div class="contact-value">linkedin.com/in/adam-koda-5a8160294</div>
+              </div>
+            </a>
+            <div class="contact-info-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <div class="contact-label">Location</div>
+                <div class="contact-value">Visakhapatnam, AP, India &middot; Available for Remote Work</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <h3 class="form-card-title">Send a Message</h3>
+            <form id="contact-form" class="contact-form" novalidate>
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+              <div class="form-row">
+                <div class="form-field"><input type="text" id="contact-name" name="name" class="form-input" placeholder="Your Name" required /></div>
+                <div class="form-field"><input type="email" id="contact-email" name="email" class="form-input" placeholder="Your Email" required /></div>
+              </div>
+              <div class="form-field"><input type="text" id="contact-subject" name="subject" class="form-input" placeholder="Subject" required /></div>
+              <div class="form-field"><textarea id="contact-message" name="message" class="form-textarea" placeholder="Your Message" required></textarea></div>
+              <button type="submit" id="form-submit-btn" class="btn btn-accent form-submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-name">Koda Adam</p>
+      <p class="footer-tagline">Software Developer | Backend &amp; Full-Stack Apps | AI &amp; Embedded Systems</p>
+      <p class="footer-copy">&copy; 2026 Koda Adam. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>

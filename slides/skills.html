@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B132B" />
+  <title>Technical Skills | Koda Adam</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/skills.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../index.html" class="brand"><span class="brand-dot" aria-hidden="true"></span><span>Koda Adam</span></a>
+      <div class="nav-right">
+        <nav aria-label="Slide Navigation">
+          <ul class="nav-links">
+            <li><a href="home.html" class="nav-link">Home</a></li>
+            <li><a href="skills.html" class="nav-link active">Skills</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"></button>
+        <button type="button" id="mobile-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <ul class="mobile-nav-list">
+      <li><a href="home.html" class="nav-link">Home</a></li>
+      <li><a href="skills.html" class="nav-link active">Skills</a></li>
+      <li><a href="experience.html" class="nav-link">Experience</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main style="padding-top: var(--nav-height);">
+    <section id="skills" data-slide="skills" class="slide-section slide-section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">A well-rounded skill set focused on backend services, web and mobile apps, and AI software, alongside hands-on experience with embedded hardware.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-header"><span class="skill-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></span><h3 class="skill-card-title">Programming Languages</h3></div>
+            <div class="skill-pills"><span class="pill">C</span><span class="pill">C++</span><span class="pill">Python</span><span class="pill">TypeScript</span><span class="pill">JavaScript</span><span class="pill">MySQL</span><span class="pill">Verilog HDL</span><span class="pill">Assembly</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-header"><span class="skill-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg></span><h3 class="skill-card-title">Backend &amp; Cloud</h3></div>
+            <div class="skill-pills"><span class="pill">Node.js</span><span class="pill">Express.js</span><span class="pill">Flask</span><span class="pill">REST APIs</span><span class="pill">Socket.IO</span><span class="pill">MongoDB</span><span class="pill">Firebase</span><span class="pill">Nginx</span><span class="pill">GCP</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-header"><span class="skill-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg></span><h3 class="skill-card-title">Hardware &amp; Embedded</h3></div>
+            <div class="skill-pills"><span class="pill">FPGA</span><span class="pill">Vivado</span><span class="pill">Arduino</span><span class="pill">NodeMCU</span><span class="pill">Raspberry Pi</span><span class="pill">Jetson Nano</span><span class="pill">8051 / 8086</span><span class="pill">IoT</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-header"><span class="skill-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v4"></path><path d="M12 18v4"></path><path d="M4.93 4.93l2.83 2.83"></path><path d="M16.24 16.24l2.83 2.83"></path><path d="M2 12h4"></path><path d="M18 12h4"></path><path d="M4.93 19.07l2.83-2.83"></path><path d="M16.24 7.76l2.83-2.83"></path></svg></span><h3 class="skill-card-title">AI, ML &amp; Robotics</h3></div>
+            <div class="skill-pills"><span class="pill">Machine Learning</span><span class="pill">Deep Learning</span><span class="pill">Computer Vision</span><span class="pill">YOLOv8</span><span class="pill">OpenCV</span><span class="pill">Reinforcement Learning</span><span class="pill">AirSim</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-header"><span class="skill-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></span><h3 class="skill-card-title">Frontend &amp; Mobile</h3></div>
+            <div class="skill-pills"><span class="pill">Flutter</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Android Studio</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-header"><span class="skill-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg></span><h3 class="skill-card-title">DevOps &amp; Core CS</h3></div>
+            <div class="skill-pills"><span class="pill">Docker</span><span class="pill">Docker Compose</span><span class="pill">Git &amp; GitHub</span><span class="pill">DSA</span><span class="pill">OOP's</span><span class="pill">Networking</span><span class="pill">DBMS</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-name">Koda Adam</p>
+      <p class="footer-tagline">Software Developer | Backend &amp; Full-Stack Apps | AI &amp; Embedded Systems</p>
+      <p class="footer-copy">&copy; 2026 Koda Adam. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/skills.js"></script>
+</body>
+</html>

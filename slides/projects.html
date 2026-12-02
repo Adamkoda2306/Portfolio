@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B132B" />
+  <title>Projects | Koda Adam</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/projects.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../index.html" class="brand"><span class="brand-dot" aria-hidden="true"></span><span>Koda Adam</span></a>
+      <div class="nav-right">
+        <nav aria-label="Slide Navigation">
+          <ul class="nav-links">
+            <li><a href="home.html" class="nav-link">Home</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="projects.html" class="nav-link active">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"></button>
+        <button type="button" id="mobile-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <ul class="mobile-nav-list">
+      <li><a href="home.html" class="nav-link">Home</a></li>
+      <li><a href="skills.html" class="nav-link">Skills</a></li>
+      <li><a href="experience.html" class="nav-link">Experience</a></li>
+      <li><a href="projects.html" class="nav-link active">Projects</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main style="padding-top: var(--nav-height);">
+    <section id="projects" data-slide="projects" class="slide-section slide-section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Five projects combining software engineering, mobile and web apps, AI tools, and connected hardware.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="ai software">
+            <div class="project-thumb">
+              <img src="../assets/projects/thumb-agrivision-dark.jpg" alt="AgriVision" class="project-img--dark" />
+              <img src="../assets/projects/thumb-agrivision-light.jpg" alt="AgriVision" class="project-img--light" />
+              <span class="project-badge">Production</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AgriVision</h3>
+              <p class="project-desc">A smart farming mobile app built with Flutter, Node.js, and TypeScript. It helps farmers spot 55+ plant diseases offline using AI, check local weather, and get clear crop and fertilizer tips.</p>
+              <div class="project-tags"><span class="pill">Flutter</span><span class="pill">Node.js</span><span class="pill">TypeScript</span><span class="pill">TensorFlow Lite</span><span class="pill">MongoDB</span></div>
+              <div class="project-actions"><a href="https://github.com/Adamkoda2306/AgriVision" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Code</a><a href="https://agrivision-livid.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Demo</a></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-thumb">
+              <img src="../assets/projects/thumb-uav-dark.jpg" alt="Spatio-Visual UAV Navigation" class="project-img--dark" />
+              <img src="../assets/projects/thumb-uav-light.jpg" alt="Spatio-Visual UAV Navigation" class="project-img--light" />
+              <span class="project-badge">Research</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Spatio-Visual UAV Navigation</h3>
+              <p class="project-desc">An AI navigation software project for autonomous drones in 3D simulation. Uses computer vision and reinforcement learning in Python and PyTorch to guide smooth, collision-free flight paths.</p>
+              <div class="project-tags"><span class="pill">Python</span><span class="pill">PyTorch</span><span class="pill">U-Net</span><span class="pill">PPO / TRPO</span><span class="pill">AirSim</span></div>
+              <div class="project-actions"><a href="https://github.com/Adamkoda2306/Autonomous-UAV-Navigation-via-Spatio-Visual-Reinforcement-Learning" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Code</a><a href="https://drive.google.com/drive/folders/1zOAIk7mfYaNyqFdHqXwZy14-wXjR074v?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Demo</a></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="software">
+            <div class="project-thumb">
+              <img src="../assets/projects/thumb-logsave-dark.jpg" alt="LogSave Hub" class="project-img--dark" />
+              <img src="../assets/projects/thumb-logsave-light.jpg" alt="LogSave Hub" class="project-img--light" />
+              <span class="project-badge">Published npm</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">LogSave Hub</h3>
+              <p class="project-desc">An open-source Node.js package published on npm for tracking app logs in real time. Includes a live web dashboard, search filters, automatic log cleanup, and simple Express setup.</p>
+              <div class="project-tags"><span class="pill">Node.js</span><span class="pill">TypeScript</span><span class="pill">Socket.IO</span><span class="pill">Express.js</span><span class="pill">NPM</span></div>
+              <div class="project-actions"><a href="https://github.com/Adamkoda2306/logsave-hub" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Code</a><a href="https://www.npmjs.com/package/logsave-hub" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Package</a></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="hardware ai">
+            <div class="project-thumb">
+              <img src="../assets/projects/thumb-eeg-dark.jpg" alt="EEG Alzheimer's Detection on Zynq FPGA" class="project-img--dark" />
+              <img src="../assets/projects/thumb-eeg-light.jpg" alt="EEG Alzheimer's Detection on Zynq FPGA" class="project-img--light" />
+              <span class="project-badge">Hardware ML</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">EEG-Based Alzheimer's Detection on Zynq FPGA</h3>
+              <p class="project-desc">A machine learning project that processes brainwave signals in Python to detect early signs of Alzheimer's and runs the trained prediction model directly on an FPGA hardware board for fast results.</p>
+              <div class="project-tags"><span class="pill">Verilog HDL</span><span class="pill">Xilinx Zynq</span><span class="pill">Vivado</span><span class="pill">Python</span><span class="pill">Scikit-learn</span></div>
+              <div class="project-actions"><a href="https://github.com/Adamkoda2306/EEG-Based-Alzheimer-s-Detection-on-Zynq-FPGA-Board" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Code</a><a href="https://drive.google.com/file/d/17iZ-i_4rV2XGE5D84fSEbNI86pIDY8Sc/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Demo</a></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="hardware software">
+            <div class="project-thumb">
+              <img src="../assets/projects/thumb-iot-dark.jpg" alt="IoT Water Management" class="project-img--dark" />
+              <img src="../assets/projects/thumb-iot-light.jpg" alt="IoT Water Management" class="project-img--light" />
+              <span class="project-badge">Hackathon Award</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">IoT Water Management</h3>
+              <p class="project-desc">A real-time water monitoring web and mobile platform. Reads water quality sensors through Arduino and Wi-Fi chips and streams live readings and safety alerts via Firebase and Flutter.</p>
+              <div class="project-tags"><span class="pill">Arduino Uno</span><span class="pill">ESP8266</span><span class="pill">Firebase</span><span class="pill">Flutter</span><span class="pill">IoT</span></div>
+              <div class="project-actions"><a href="https://github.com/Adamkoda2306/Utkrista_Event_IOT_Water_Management" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Code</a><a href="https://adamkoda2306.github.io/Utkrista_Event_IOT_Water_Management/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Demo</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-name">Koda Adam</p>
+      <p class="footer-tagline">Software Developer | Backend &amp; Full-Stack Apps | AI &amp; Embedded Systems</p>
+      <p class="footer-copy">&copy; 2026 Koda Adam. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/projects.js"></script>
+</body>
+</html>

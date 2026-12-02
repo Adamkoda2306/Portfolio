@@ -1,29 +1,811 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <title>Koda Adam</title>
+  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="description" content="portfolio of Koda Adam" />
-  <meta name="keywords" content="Adam Koda, Koda Adam">
-  <meta name="author" content="Koda Adam">
-  <meta property="og:title" content="Koda Adam">
-  <meta property="og:description" content="Portfolio of Adam Koda">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.adamkoda.dedyn.io">
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="manifest" href="/manifest.json" />
-  <meta name="google-site-verification" content="LZqsdtAGsv-yhRzy3NZPjS0H4eR_SwU5mSBmnMwSIdc" />
-  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fdevportfol2728back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"></script>
-  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
-  </head>
+  <meta name="theme-color" content="#0B132B" />
+  <meta name="description" content="Portfolio of Koda Adam — Software Developer building web apps, backend APIs, AI tools, and smart hardware projects." />
+  <meta name="keywords" content="Koda Adam, Adam Koda, Portfolio, Software Developer, Backend Developer, Full Stack, IoT" />
+  <meta name="author" content="Koda Adam" />
+  <meta property="og:title" content="Koda Adam | Portfolio" />
+  <meta property="og:description" content="Portfolio of Koda Adam — software developer crafting reliable apps, cloud backends, and connected hardware." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.adamkoda.dedyn.io" />
+  <title>Koda Adam | Software &amp; Embedded Engineer</title>
 
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/skills.css" />
+  <link rel="stylesheet" href="css/experience.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
 <body>
-  <noscript>You need to enable JavaScript to run this app.</noscript>
-  <div class="dhiwise-code" id="root"></div>
-  <script type="module" src="/src/index.jsx"></script>
-</body>
+  <!-- Fixed Navigation Bar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Koda Adam</span>
+      </a>
 
+      <div class="nav-right">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link active" data-target="home">Home</a></li>
+            <li><a href="#skills" class="nav-link" data-target="skills">Skills</a></li>
+            <li><a href="#experience" class="nav-link" data-target="experience">Experience</a></li>
+            <li><a href="#projects" class="nav-link" data-target="projects">Projects</a></li>
+            <li><a href="#contact" class="nav-link" data-target="contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle theme"></button>
+
+        <button type="button" id="mobile-toggle" class="mobile-toggle" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="nav-link active" data-target="home">Home</a></li>
+      <li><a href="#skills" class="nav-link" data-target="skills">Skills</a></li>
+      <li><a href="#experience" class="nav-link" data-target="experience">Experience</a></li>
+      <li><a href="#projects" class="nav-link" data-target="projects">Projects</a></li>
+      <li><a href="#contact" class="nav-link" data-target="contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- ===================================================================
+         SLIDE 1: HERO SECTION
+         =================================================================== -->
+    <section id="home" data-slide="home" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column -->
+          <div class="hero-content">
+            <div class="availability-badge">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"></path>
+              </svg>
+              <span>Available for Work</span>
+            </div>
+
+            <h1 class="hero-title">
+              Hello, I'm<br />
+              <span class="accent-text">Koda Adam</span>
+            </h1>
+
+            <p class="hero-lead">
+              <strong>Software Developer</strong> &amp; B.Tech ECE Student at IIIT Sri City &mdash;
+              <span id="hero-role-cycle" style="transition: opacity 0.22s ease;">Backend &amp; Full-Stack Developer</span>
+            </p>
+
+            <p class="hero-description">
+              I build fast web apps, mobile apps, and reliable backend APIs. Along with software development, I enjoy working with AI tools, smart sensors, and hardware boards to solve real-world problems.
+            </p>
+
+            <div class="hero-actions">
+              <a href="assets/resume.pdf" download class="btn btn-accent">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <a href="#projects" class="btn btn-outline">
+                <span>View My Work</span>
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <a href="https://github.com/Adamkoda2306" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="GitHub profile">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/adam-koda-5a8160294/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn profile">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a href="mailto:adam.koda2995@gmail.com" class="social-circle" aria-label="Send email to Koda Adam">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Circular Portrait -->
+          <div class="hero-visual">
+            <div class="portrait-wrapper">
+              <div class="portrait-ring">
+                <div class="portrait-inner">
+                  <img
+                    src="assets/hero-engineer-dark.jpg"
+                    alt="3D cartoon ECE and software engineer with autonomous drone, FPGA board, and laptop"
+                    class="portrait-img portrait-img--dark"
+                  />
+                  <img
+                    src="assets/hero-engineer-light.jpg"
+                    alt="3D cartoon ECE and software engineer with autonomous drone, FPGA board, and laptop"
+                    class="portrait-img portrait-img--light"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Stats & Scroll Cue -->
+        <div class="hero-bottom">
+          <div class="hero-stats">
+            <div>
+              <div class="stat-value">10+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div>
+              <div class="stat-value">10+</div>
+              <div class="stat-label">Months Experience</div>
+            </div>
+          </div>
+
+          <a href="#skills" class="scroll-explore">
+            <span>Scroll to explore</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SLIDE 2: TECHNICAL SKILLS SECTION
+         =================================================================== -->
+    <section id="skills" data-slide="skills" class="slide-section slide-section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            A well-rounded skill set focused on backend services, web and mobile apps, and AI software, alongside hands-on experience with embedded hardware.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3 class="skill-card-title">Programming Languages</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="pill">C</span>
+              <span class="pill">C++</span>
+              <span class="pill">Python</span>
+              <span class="pill">TypeScript</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">Verilog HDL</span>
+              <span class="pill">Dart</span>
+              <span class="pill">Assembly</span>
+              <span class="pill">Bash</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </span>
+              <h3 class="skill-card-title">Backend &amp; Cloud</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="pill">Node.js</span>
+              <span class="pill">Express.js</span>
+              <span class="pill">Flask</span>
+              <span class="pill">REST APIs</span>
+              <span class="pill">Socket.IO</span>
+              <span class="pill">MongoDB</span>
+              <span class="pill">Firebase</span>
+              <span class="pill">Nginx</span>
+              <span class="pill">GCP</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </span>
+              <h3 class="skill-card-title">Hardware &amp; Embedded</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="pill">Xilinx Zynq FPGA</span>
+              <span class="pill">Vivado</span>
+              <span class="pill">Arduino Uno</span>
+              <span class="pill">NodeMCU ESP8266</span>
+              <span class="pill">Raspberry Pi</span>
+              <span class="pill">Jetson Nano</span>
+              <span class="pill">8051 / 8086</span>
+              <span class="pill">IoT</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M12 2v4"></path>
+                  <path d="M12 18v4"></path>
+                  <path d="M4.93 4.93l2.83 2.83"></path>
+                  <path d="M16.24 16.24l2.83 2.83"></path>
+                  <path d="M2 12h4"></path>
+                  <path d="M18 12h4"></path>
+                  <path d="M4.93 19.07l2.83-2.83"></path>
+                  <path d="M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </span>
+              <h3 class="skill-card-title">AI, ML &amp; Robotics</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="pill">PyTorch</span>
+              <span class="pill">TensorFlow Lite</span>
+              <span class="pill">Scikit-learn</span>
+              <span class="pill">YOLOv8</span>
+              <span class="pill">OpenCV</span>
+              <span class="pill">U-Net</span>
+              <span class="pill">PPO / TRPO RL</span>
+              <span class="pill">AirSim</span>
+              <span class="pill">EEG DSP</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                  <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                </svg>
+              </span>
+              <h3 class="skill-card-title">Frontend &amp; Mobile</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="pill">Flutter</span>
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">Vanilla JS</span>
+              <span class="pill">Android Studio</span>
+              <span class="pill">Responsive UI</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </span>
+              <h3 class="skill-card-title">DevOps &amp; Core CS</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="pill">Docker</span>
+              <span class="pill">Docker Compose</span>
+              <span class="pill">Git &amp; GitHub</span>
+              <span class="pill">k6 Load Testing</span>
+              <span class="pill">DSA</span>
+              <span class="pill">OOP</span>
+              <span class="pill">Networking</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SLIDE 3: PROFESSIONAL EXPERIENCE SECTION
+         =================================================================== -->
+    <section id="experience" data-slide="experience" class="slide-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">
+            Real-world experience building scalable backend services, clean APIs, and smart software pipelines.
+          </p>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-card reveal">
+            <div class="experience-top">
+              <div class="experience-role-wrap">
+                <span class="experience-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="experience-role">Part-Time Backend Developer</h3>
+                  <p class="experience-company">SensorSync Innovations</p>
+                </div>
+              </div>
+
+              <div class="experience-meta">
+                <span class="meta-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                  <span>September 2025 &ndash; March 2026</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Sri City, India</span>
+                </span>
+              </div>
+            </div>
+
+            <p class="experience-summary">
+              Re-engineered a monolithic Node.js backend into a modular TypeScript microservices architecture for improved scalability, maintainability, and deployment. Implemented 6 containerized services with Docker and Docker Compose, configured Nginx for reverse proxy routing, and deployed onto a GCP VM instance using an automated CI/CD pipeline with GitHub Actions.
+            </p>
+
+            <ul class="experience-highlights">
+              <li>Re-engineered a monolithic Node.js backend into modular TypeScript microservices for scalability and maintainability.</li>
+              <li>Implemented 6 containerized services using Docker and Docker Compose with Nginx reverse proxy routing.</li>
+              <li>Deployed the full architecture onto a GCP VM instance via an automated GitHub Actions CI/CD pipeline.</li>
+            </ul>
+
+            <div class="experience-footer">
+              <div class="experience-tags">
+                <span class="pill">TypeScript</span>
+                <span class="pill">Node.js</span>
+                <span class="pill">MongoDB</span>
+                <span class="pill">Docker</span>
+                <span class="pill">Docker Compose</span>
+                <span class="pill">Nginx</span>
+                <span class="pill">Cloudinary</span>
+                <span class="pill">Twilio</span>
+                <span class="pill">GCP</span>
+              </div>
+              <button type="button" class="experience-toggle" aria-expanded="false">View Highlights</button>
+            </div>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="experience-top">
+              <div class="experience-role-wrap">
+                <span class="experience-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="experience-role">Backend Developer Intern</h3>
+                  <p class="experience-company">SensorSync Innovations</p>
+                </div>
+              </div>
+
+              <div class="experience-meta">
+                <span class="meta-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                  <span>May 2025 &ndash; July 2025</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Sri City, India</span>
+                </span>
+              </div>
+            </div>
+
+            <p class="experience-summary">
+              Designed and deployed Node.js backend services for authentication, transaction workflows, and real-time data processing. Built an ML data pipeline integrating computer vision outputs with predictive models, connecting field-captured data to end-to-end analytics and achieving 93.6% system accuracy.
+            </p>
+
+            <ul class="experience-highlights">
+              <li>Designed and deployed Node.js backend services for authentication, transaction workflows, and real-time data processing.</li>
+              <li>Built an ML data pipeline integrating computer vision outputs with predictive models from field-captured data.</li>
+              <li>Delivered end-to-end analytics achieving 93.6% system accuracy.</li>
+            </ul>
+
+            <div class="experience-footer">
+              <div class="experience-tags">
+                <span class="pill">Node.js</span>
+                <span class="pill">Express.js</span>
+                <span class="pill">MongoDB</span>
+                <span class="pill">Python</span>
+                <span class="pill">YOLOv8</span>
+                <span class="pill">OpenCV</span>
+                <span class="pill">Jetson Nano</span>
+                <span class="pill">Firebase FCM</span>
+                <span class="pill">Twilio</span>
+                <span class="pill">Cloudinary</span>
+                <span class="pill">Render</span>
+              </div>
+              <button type="button" class="experience-toggle" aria-expanded="false">View Highlights</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SLIDE 4: FEATURED PROJECTS SECTION (5 PROJECTS)
+         =================================================================== -->
+    <section id="projects" data-slide="projects" class="slide-section slide-section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Five projects combining software engineering, mobile and web apps, AI tools, and connected hardware.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: AgriVision -->
+          <article class="project-card reveal" data-category="ai software">
+            <div class="project-thumb">
+              <img src="assets/projects/thumb-agrivision-dark.jpg" alt="AgriVision AI Powered Smart Farming Application" class="project-img--dark" loading="lazy" />
+              <img src="assets/projects/thumb-agrivision-light.jpg" alt="AgriVision AI Powered Smart Farming Application" class="project-img--light" loading="lazy" />
+              <span class="project-badge">Production</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AgriVision</h3>
+              <p class="project-desc">
+                A smart farming mobile app built with Flutter, Node.js, and TypeScript. It helps farmers spot 55+ plant diseases offline using AI, check local weather, and get clear crop and fertilizer tips.
+              </p>
+              <div class="project-tags">
+                <span class="pill">Flutter</span>
+                <span class="pill">Node.js</span>
+                <span class="pill">TypeScript</span>
+                <span class="pill">TensorFlow Lite</span>
+                <span class="pill">Flask</span>
+                <span class="pill">MongoDB</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Adamkoda2306/AgriVision" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>Code</span>
+                </a>
+                <a href="https://agrivision-livid.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Spatio-Visual -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-thumb">
+              <img src="assets/projects/thumb-uav-dark.jpg" alt="Spatio-Visual Abstraction Layers for Map-Less UAV Navigation" class="project-img--dark" loading="lazy" />
+              <img src="assets/projects/thumb-uav-light.jpg" alt="Spatio-Visual Abstraction Layers for Map-Less UAV Navigation" class="project-img--light" loading="lazy" />
+              <span class="project-badge">Research</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Spatio-Visual UAV Navigation</h3>
+              <p class="project-desc">
+                An AI navigation software project for autonomous drones in 3D simulation. Uses computer vision and reinforcement learning in Python and PyTorch to guide smooth, collision-free flight paths.
+              </p>
+              <div class="project-tags">
+                <span class="pill">Python</span>
+                <span class="pill">PyTorch</span>
+                <span class="pill">U-Net</span>
+                <span class="pill">PPO / TRPO</span>
+                <span class="pill">AirSim</span>
+                <span class="pill">OpenCV</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Adamkoda2306/Autonomous-UAV-Navigation-via-Spatio-Visual-Reinforcement-Learning" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>Code</span>
+                </a>
+                <a href="https://drive.google.com/drive/folders/1zOAIk7mfYaNyqFdHqXwZy14-wXjR074v?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: LogSave Hub -->
+          <article class="project-card reveal" data-category="software">
+            <div class="project-thumb">
+              <img src="assets/projects/thumb-logsave-dark.jpg" alt="LogSave Hub Real-Time Logging and Monitoring Platform" class="project-img--dark" loading="lazy" />
+              <img src="assets/projects/thumb-logsave-light.jpg" alt="LogSave Hub Real-Time Logging and Monitoring Platform" class="project-img--light" loading="lazy" />
+              <span class="project-badge">Published npm</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">LogSave Hub</h3>
+              <p class="project-desc">
+                An open-source Node.js package published on npm for tracking app logs in real time. Includes a live web dashboard, search filters, automatic log cleanup, and simple Express setup.
+              </p>
+              <div class="project-tags">
+                <span class="pill">Node.js</span>
+                <span class="pill">TypeScript</span>
+                <span class="pill">Socket.IO</span>
+                <span class="pill">Express.js</span>
+                <span class="pill">Winston</span>
+                <span class="pill">NPM</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Adamkoda2306/logsave-hub" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>Code</span>
+                </a>
+                <a href="https://www.npmjs.com/package/logsave-hub" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Package</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: EEG-Based Alzheimer's Detection on Zynq FPGA -->
+          <article class="project-card reveal" data-category="hardware ai">
+            <div class="project-thumb">
+              <img src="assets/projects/thumb-eeg-dark.jpg" alt="EEG-Based Alzheimer's Detection on Xilinx Zynq FPGA" class="project-img--dark" loading="lazy" />
+              <img src="assets/projects/thumb-eeg-light.jpg" alt="EEG-Based Alzheimer's Detection on Xilinx Zynq FPGA" class="project-img--light" loading="lazy" />
+              <span class="project-badge">Hardware ML</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">EEG-Based Alzheimer's Detection on Zynq FPGA</h3>
+              <p class="project-desc">
+                A machine learning project that processes brainwave signals in Python to detect early signs of Alzheimer's and runs the trained prediction model directly on an FPGA hardware board for fast results.
+              </p>
+              <div class="project-tags">
+                <span class="pill">Verilog HDL</span>
+                <span class="pill">Xilinx Zynq</span>
+                <span class="pill">Vivado</span>
+                <span class="pill">Python</span>
+                <span class="pill">Scikit-learn</span>
+                <span class="pill">MNE</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Adamkoda2306/EEG-Based-Alzheimer-s-Detection-on-Zynq-FPGA-Board" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>Code</span>
+                </a>
+                <a href="https://drive.google.com/file/d/17iZ-i_4rV2XGE5D84fSEbNI86pIDY8Sc/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: IoT Water Management -->
+          <article class="project-card reveal" data-category="hardware software">
+            <div class="project-thumb">
+              <img src="assets/projects/thumb-iot-dark.jpg" alt="IoT Water Quality Monitoring and Management System" class="project-img--dark" loading="lazy" />
+              <img src="assets/projects/thumb-iot-light.jpg" alt="IoT Water Quality Monitoring and Management System" class="project-img--light" loading="lazy" />
+              <span class="project-badge">Hackathon Award</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">IoT Water Management</h3>
+              <p class="project-desc">
+                A real-time water monitoring web and mobile platform. Reads water quality sensors through Arduino and Wi-Fi chips and streams live readings and safety alerts via Firebase and Flutter.
+              </p>
+              <div class="project-tags">
+                <span class="pill">Arduino Uno</span>
+                <span class="pill">ESP8266</span>
+                <span class="pill">Firebase</span>
+                <span class="pill">Flutter</span>
+                <span class="pill">JavaScript</span>
+                <span class="pill">IoT</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Adamkoda2306/Utkrista_Event_IOT_Water_Management" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>Code</span>
+                </a>
+                <a href="https://adamkoda2306.github.io/Utkrista_Event_IOT_Water_Management/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SLIDE 5: CONTACT SECTION
+         =================================================================== -->
+    <section id="contact" data-slide="contact" class="slide-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="section-subtitle">
+            Looking to build an app, backend service, or smart system? Feel free to reach out and let's talk about how we can work together.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Cards -->
+          <div class="contact-info-list reveal">
+            <a href="mailto:adam.koda2995@gmail.com" class="contact-info-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value">adam.koda2995@gmail.com</div>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/adam-koda-5a8160294/" target="_blank" rel="noopener noreferrer" class="contact-info-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </span>
+              <div>
+                <div class="contact-label">LinkedIn</div>
+                <div class="contact-value">linkedin.com/in/adam-koda-5a8160294</div>
+              </div>
+            </a>
+
+            <div class="contact-info-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <div class="contact-label">Location</div>
+                <div class="contact-value">Visakhapatnam, AP, India &middot; Available for Remote Work</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="contact-form-card reveal">
+            <h3 class="form-card-title">Send a Message</h3>
+            <form id="contact-form" class="contact-form" novalidate>
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your Name" required aria-label="Your Name" />
+                </div>
+                <div class="form-field">
+                  <input type="email" id="contact-email" name="email" class="form-input" placeholder="Your Email" required aria-label="Your Email" />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="Subject" required aria-label="Subject" />
+              </div>
+
+              <div class="form-field">
+                <textarea id="contact-message" name="message" class="form-textarea" placeholder="Your Message" required aria-label="Your Message"></textarea>
+              </div>
+
+              <button type="submit" id="form-submit-btn" class="btn btn-accent form-submit">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-name">Koda Adam</p>
+      <p class="footer-tagline">Software Developer | Backend &amp; Full-Stack Apps | AI &amp; Embedded Systems</p>
+      <p class="footer-copy">&copy; 2026 Koda Adam. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/skills.js"></script>
+  <script src="js/experience.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/contact.js"></script>
+</body>
 </html>
