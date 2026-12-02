@@ -1,21 +1,22 @@
 /**
- * server.mjs
+ * scripts/dev-server.mjs
  * Zero-dependency local server that loads .env, serves the static portfolio,
  * and handles POST /api/contact securely without exposing keys to the browser.
- * Run: node server.mjs
+ * Run: node scripts/dev-server.mjs
  */
 
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import contactHandler from './api/contact.js';
+import contactHandler from '../api/contact.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT_DIR = path.resolve(__dirname, '..');
 const PORT = Number(process.env.PORT) || 8080;
 
 // Load .env into process.env
-const envPath = path.join(__dirname, '.env');
+const envPath = path.join(ROOT_DIR, '.env');
 if (fs.existsSync(envPath)) {
   for (const rawLine of fs.readFileSync(envPath, 'utf8').split(/\r?\n/)) {
     const line = rawLine.trim();
@@ -64,8 +65,8 @@ function createResponseAdapter(res) {
 const server = http.createServer((req, res) => {
   const urlPath = (req.url || '/').split('?')[0];
 
-  // Block hidden/sensitive files (.env, .git, etc.)
-  if (urlPath.includes('/.') || urlPath.startsWith('/api/') && urlPath !== '/api/contact') {
+  // Block hidden/sensitive files (.env, .git, scripts/, etc.)
+  if (urlPath.includes('/.') || urlPath.startsWith('/scripts/') || (urlPath.startsWith('/api/') && urlPath !== '/api/contact')) {
     res.statusCode = 403;
     res.end('Forbidden');
     return;
@@ -89,8 +90,8 @@ const server = http.createServer((req, res) => {
   }
 
   const relPath = urlPath === '/' ? 'index.html' : urlPath.replace(/^\/+/, '');
-  const safePath = path.normalize(path.join(__dirname, relPath));
-  if (!safePath.startsWith(__dirname) || !fs.existsSync(safePath) || fs.statSync(safePath).isDirectory()) {
+  const safePath = path.normalize(path.join(ROOT_DIR, relPath));
+  if (!safePath.startsWith(ROOT_DIR) || !fs.existsSync(safePath) || fs.statSync(safePath).isDirectory()) {
     res.statusCode = 404;
     res.end('Not found');
     return;

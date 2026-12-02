@@ -19,7 +19,15 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { name, email, subject, message } = req.body || {};
+  let body = req.body;
+  if (typeof body === 'string') {
+    try {
+      body = JSON.parse(body);
+    } catch {
+      body = {};
+    }
+  }
+  const { name, email, subject, message } = body || {};
 
   if (!name || !email || !subject || !message) {
     return res.status(400).json({ error: 'All fields are required.' });
