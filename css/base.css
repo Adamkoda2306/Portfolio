@@ -1,36 +1,36 @@
 /* ==========================================================================
-   Base Styles & 60-30-5-5 Color System
-   Primary (60%):   #0B132B
-   Secondary (30%): #1C2541
-   Tertiary (5%):   #3A506B
-   Accent (5%):     #5BC0BE
+   Base Styles & 60-30-5-5 Color System (Black Dark Theme + Light Theme)
+   Dark Primary (60%):   #050505
+   Dark Secondary (30%): #111113
+   Dark Tertiary (5%):   #27272A
+   Accent (5%):          #5BC0BE
    ========================================================================== */
 
 :root {
-  /* 60-30-5-5 Palette */
-  --color-primary-bg: #0B132B;
-  --color-secondary-bg: #1C2541;
-  --color-surface-elevated: #232F52;
-  --color-tertiary: #3A506B;
+  /* 60-30-5-5 Palette (Complete Black Shade) */
+  --color-primary-bg: #050505;
+  --color-secondary-bg: #000000b7;
+  --color-surface-elevated: #1A1A1D;
+  --color-tertiary: #27272A;
   --color-accent: #5BC0BE;
   --color-accent-hover: #73D2D0;
   --color-accent-soft: rgba(91, 192, 190, 0.14);
-  --color-pill-bg: rgba(58, 80, 107, 0.35);
+  --color-pill-bg: rgba(39, 39, 42, 0.436);
 
   /* Text Hierarchy */
-  --text-primary: #F8FAFC;
-  --text-secondary: #CBD5E1;
-  --text-muted: #94A3B8;
-  --text-on-accent: #0B132B;
+  --text-primary: #FAFAFA;
+  --text-secondary: #D4D4D8;
+  --text-muted: #A1A1AA;
+  --text-on-accent: #050505;
 
   /* Borders, Glass & Elevation */
-  --border-color: rgba(58, 80, 107, 0.72);
-  --border-subtle: rgba(58, 80, 107, 0.45);
+  --border-color: rgba(63, 63, 70, 0.72);
+  --border-subtle: rgba(63, 63, 70, 0.42);
   --border-accent: rgba(91, 192, 190, 0.65);
-  --nav-bg: rgba(11, 19, 43, 0.88);
-  --input-bg: rgba(11, 19, 43, 0.65);
-  --shadow-card: 0 12px 32px rgba(4, 8, 20, 0.45);
-  --shadow-glow: 0 0 36px rgba(91, 192, 190, 0.14);
+  --nav-bg: rgba(5, 5, 5, 0.88);
+  --input-bg: rgba(5, 5, 5, 0.78);
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 36px rgba(91, 192, 190, 0.12);
 
   /* Status */
   --status-online: #22C55E;
@@ -130,7 +130,7 @@ button {
   background: linear-gradient(
     180deg,
     var(--color-primary-bg) 0%,
-    rgba(28, 37, 65, 0.38) 50%,
+    rgba(17, 17, 19, 0.6) 50%,
     var(--color-primary-bg) 100%
   );
 }

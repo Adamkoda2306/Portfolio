@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1C2541" />
-      <stop offset="100%" stop-color="#0B132B" />
+      <stop offset="0%" stop-color="#141416" />
+      <stop offset="100%" stop-color="#050505" />
     </linearGradient>
     <clipPath id="badgeClip">
       <rect x="4" y="4" width="120" height="120" rx="28" />
@@ -47,8 +47,8 @@
     <path d="M56 59 Q64 64.5 72 59" stroke="#9D5D3E" stroke-width="2.6" stroke-linecap="round" fill="none" />
 
     <!-- Open Silver/Slate Laptop in front -->
-    <rect x="28" y="83" width="72" height="39" rx="7" fill="#CBD5E1" stroke="#3A506B" stroke-width="2.5" />
-    <rect x="33" y="87" width="62" height="31" rx="4" fill="#0B132B" />
+    <rect x="28" y="83" width="72" height="39" rx="7" fill="#CBD5E1" stroke="#27272A" stroke-width="2.5" />
+    <rect x="33" y="87" width="62" height="31" rx="4" fill="#050505" />
     <!-- Glowing teal code/emblem on laptop lid -->
     <circle cx="64" cy="102" r="6" fill="#5BC0BE" />
     <circle cx="64" cy="102" r="2.5" fill="#F8FAFC" />
